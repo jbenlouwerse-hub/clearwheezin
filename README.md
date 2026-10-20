@@ -1,17 +1,19 @@
 # Clearwheezin website
 
-Static site for Clearwheezin’ hosted with GitHub Pages.
+Static website hosted with GitHub Pages. The 2027 edition is prepared for June 12–13, with 5 km, 10 km and hourly endurance formats.
 
-## Gallery workflow
+Edit `event-config.json`, `sponsors-data.json`, and `templates/`, then run:
 
-Recommended image structure for future photo galleries:
-
-```text
-assets/gallery/2026/2026-001-start-line.jpg
-assets/gallery/2026/2026-002-hill-climb.jpg
-assets/gallery/2027/2027-001-lodge-patio.jpg
+```powershell
+python scripts/build_site.py --package
 ```
 
-Use lowercase `.jpg` names and resize images before upload. A good target is 1600 to 2000 pixels wide and under 500 KB to 1 MB per image.
+The generated root pages work with branch-based Pages hosting. `_site/` is a public-only package for preview or an artifact deployment. No production publishing source is assumed; verify Settings → Pages before pushing or deploying.
 
-After uploading a new photo, add it to `gallery-data.js` with its year, image path, caption, and alt text. The gallery page will group photos by year automatically.
+For photos, copy originals into ignored `gallery-source/YYYY/`, then run:
+
+```powershell
+python scripts/gallery_import.py --year 2026
+```
+
+See **GALLERY_README.md** for photo imports and credits, and **MAINTENANCE.md** for annual updates, registration, sponsors, testing and deployment. Original 2025 photos and a labelled 2026 site archive are preserved. Do not publish without the owner's explicit authorization.

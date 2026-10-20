@@ -1,0 +1,99 @@
+{
+  "year": 2027,
+  "startDate": "2027-06-12",
+  "endDate": "2027-06-13",
+  "datesConfirmed": true,
+  "dateLabel": "June 12 to 13, 2027",
+  "weekendLabel": "June 11 to 13, 2027",
+  "location": "Clearwater Ski Hill",
+  "startTime": "11:00 AM",
+  "finalLapTime": "10:00 AM",
+  "registrationStatus": "coming-soon",
+  "registrationURL": "",
+  "registrationOpeningMessage": "Registration Opens in January 2027",
+  "races": [
+    {
+      "name": "5 km Race",
+      "distance": "Approximately 5 km \u00b7 1 lap",
+      "format": "One continuous lap",
+      "description": "One lap? Reasonable. Get the full hill experience without the overnight commitment."
+    },
+    {
+      "name": "10 km Race",
+      "distance": "Approximately 10 km \u00b7 2 laps",
+      "format": "Two continuous laps",
+      "description": "Two laps? Questionable. Start your second lap immediately; no waiting for the next hourly whistle."
+    },
+    {
+      "name": "24-Hour Challenge",
+      "distance": "Up to 24 laps \u00b7 approximately 120 km",
+      "format": "One lap every hour",
+      "description": "Coming back every hour for 24 hours? You may want to talk to someone. Finish each lap within the hour to continue."
+    }
+  ],
+  "schedule": [
+    {
+      "date": "2027-06-11",
+      "label": "Friday, June 11, 2027",
+      "items": [
+        [
+          "6:00 PM",
+          "Camping and participant setup opens",
+          "Planning detail; timing subject to change."
+        ]
+      ]
+    },
+    {
+      "date": "2027-06-12",
+      "label": "Saturday, June 12, 2027",
+      "items": [
+        [
+          "9:00 AM",
+          "Participant check-in opens",
+          "Planning detail."
+        ],
+        [
+          "10:30 AM",
+          "Participant check-in closes",
+          "Planning detail."
+        ],
+        [
+          "10:45 AM",
+          "Pre-race briefing",
+          "Planning detail."
+        ],
+        [
+          "11:00 AM",
+          "5 km, 10 km, and 24-Hour Challenge start together",
+          "Confirmed. One hill. Three levels of questionable decision making."
+        ],
+        [
+          "12:00 PM",
+          "Second hourly endurance lap begins",
+          "Endurance runners only. The 10 km race is two continuous laps."
+        ],
+        [
+          "Every hour thereafter",
+          "Endurance challenge continues",
+          "Rest, eat, sleep, or quietly reassess your choices between laps."
+        ]
+      ]
+    },
+    {
+      "date": "2027-06-13",
+      "label": "Sunday, June 13, 2027",
+      "items": [
+        [
+          "10:00 AM",
+          "24th and final endurance lap begins",
+          "Confirmed. The final lap is timed and determines placement among competitors completing 24 laps."
+        ],
+        [
+          "12:30 PM",
+          "Proposed awards ceremony and community BBQ",
+          "Proposed timing, subject to confirmation. Bar and kitchen food and snacks are planned."
+        ]
+      ]
+    }
+  ]
+}

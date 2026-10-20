@@ -1,0 +1,5 @@
+gallery-source/
+_site/
+__pycache__/
+*.pyc
+.gallery-stage-*/
