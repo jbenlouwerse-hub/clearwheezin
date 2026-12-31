@@ -21,8 +21,8 @@ def render(c,sponsors):
  start=date.fromisoformat(c['startDate']);end=date.fromisoformat(c['endDate'])
  label=f'{start:%B} {start.day} to {end.day}, {start.year}' if start.month==end.month else f'{start:%B} {start.day} to {end:%B} {end.day}, {end.year}'
  reg=registration(c)
- desc=f"Join Clearwheezin at the {c['location']} on {label}, for a 5 km race, 10 km race, or 24-hour endurance challenge. A community fundraiser supporting the Clearwater Ski Hill."
- races='<section class="section"><div class="section-header"><div class="eyebrow">Choose your questionable decision</div><h2>One brutal 5 km loop. Three levels of questionable decision making.</h2></div><div class="grid race-grid">'
+ desc=f"Join Clearwheezin at the {c['location']} on {label}, for a 5 km race or 24-hour endurance challenge. A community fundraiser supporting the Clearwater Ski Hill."
+ races='<section class="section"><div class="section-header"><div class="eyebrow">Choose your questionable decision</div><h2>One brutal 5 km loop. Two levels of questionable decision making.</h2></div><div class="grid race-grid">'
  for race in c['races']:
   races+=f'<article class="card race-card"><h3>{e(race["name"])}</h3><p><strong>{e(race["distance"])}</strong></p><p>{e(race["format"])}</p><p>{e(race["description"])}</p><p>Saturday, {e(label.split(" to")[0])} · {e(c["startTime"])}</p>{reg}</article>'
  races+='</div></section>'

@@ -59,6 +59,16 @@ class BuildTests(unittest.TestCase):
    for html in render(c,[]).values():
     self.assertIn('class="register-small" href="index.html#registration"',html)
     self.assertNotIn('href="https://example.org/register"',html)
+ def test_current_race_formats(self):
+  c=json.loads((ROOT/'event-config.json').read_text())
+  self.assertEqual([r['name'] for r in c['races']],['5 km Race','24-Hour Challenge'])
+  pages=render(c,[])
+  for html in pages.values():
+   self.assertNotRegex(html,r'(?i)\b10\s*km\b')
+   self.assertNotIn('Three levels of questionable decision making',html)
+  for page in ('index.html','rules.html'):
+   self.assertEqual(pages[page].count('class="card race-card"'),2)
+  self.assertIn('5 km Race and 24-Hour Challenge start together',pages['schedule.html'])
  def test_sponsor_years_missing_logo_and_empty_sections(self):
   c=json.loads((ROOT/'event-config.json').read_text())
   self.assertNotIn('2027 Sponsors',render(c,[])['sponsors.html'])

@@ -19,12 +19,6 @@
       "description": "One lap? Reasonable. Get the full hill experience without the overnight commitment."
     },
     {
-      "name": "10 km Race",
-      "distance": "Approximately 10 km \u00b7 2 laps",
-      "format": "Two continuous laps",
-      "description": "Two laps? Questionable. Start your second lap immediately; no waiting for the next hourly whistle."
-    },
-    {
       "name": "24-Hour Challenge",
       "distance": "Up to 24 laps \u00b7 approximately 120 km",
       "format": "One lap every hour",
@@ -64,13 +58,13 @@
         ],
         [
           "11:00 AM",
-          "5 km, 10 km, and 24-Hour Challenge start together",
-          "Confirmed. One hill. Three levels of questionable decision making."
+          "5 km Race and 24-Hour Challenge start together",
+          "Confirmed. One hill. Two levels of questionable decision making."
         ],
         [
           "12:00 PM",
           "Second hourly endurance lap begins",
-          "Endurance runners only. The 10 km race is two continuous laps."
+          "Endurance runners only."
         ],
         [
           "Every hour thereafter",

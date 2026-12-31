@@ -1,6 +1,6 @@
 # Clearwheezin website
 
-Static website hosted with GitHub Pages. The 2027 edition is prepared for June 12–13, with 5 km, 10 km and hourly endurance formats.
+Static website hosted with GitHub Pages. The 2027 edition is prepared for June 12–13, with 5 km and hourly endurance formats.
 
 Edit `event-config.json`, `sponsors-data.json`, and `templates/`, then run:
 
