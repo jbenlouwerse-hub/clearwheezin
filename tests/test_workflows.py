@@ -40,13 +40,25 @@ class GalleryTests(unittest.TestCase):
 
 class BuildTests(unittest.TestCase):
  def test_registration_states_and_invalid_open(self):
-  c=json.loads((ROOT/'event-config.json').read_text());self.assertNotIn('href=',registration(c))
+  c=json.loads((ROOT/'event-config.json').read_text());c['registrationStatus']='coming-soon';self.assertNotIn('href=',registration(c))
   c['registrationStatus']='open'
   for url in ('','javascript:alert(1)','http://example.org','https:///missing-host'):
    c['registrationURL']=url
    with self.assertRaises(ValueError):registration(c)
   c['registrationURL']='https://example.org/register';self.assertIn('href=',registration(c))
   c['registrationStatus']='closed';self.assertIn('Registration Closed',registration(c));self.assertNotIn('href=',registration(c))
+ def test_registration_links_by_status(self):
+  c=json.loads((ROOT/'event-config.json').read_text())
+  c.update(registrationStatus='open',registrationURL='https://example.org/register')
+  for page,html in render(c,[]).items():
+   self.assertIn('class="register-small" href="https://example.org/register"',html)
+   self.assertIn('href="https://example.org/register">Registration</a>',html)
+   self.assertNotIn('Registration Opens in January 2027',html)
+  for status in ('coming-soon','closed'):
+   c['registrationStatus']=status
+   for html in render(c,[]).values():
+    self.assertIn('class="register-small" href="index.html#registration"',html)
+    self.assertNotIn('href="https://example.org/register"',html)
  def test_sponsor_years_missing_logo_and_empty_sections(self):
   c=json.loads((ROOT/'event-config.json').read_text())
   self.assertNotIn('2027 Sponsors',render(c,[])['sponsors.html'])

@@ -52,7 +52,7 @@ def render(c,sponsors):
     if s.get(field):inner+=f'<p>{e(s[field])}</p>'
    sponsorhtml+='<article class="card">'+inner+'</article>'
   sponsorhtml+='</div></section>'
- values={'YEAR':str(c['year']),'DATES':e(label),'WEEKEND':e(c['weekendLabel']),'START_TIME':e(c['startTime']),'FINAL_TIME':e(c['finalLapTime']),'RACES':races,'SCHEDULE':schedule,'SPONSORS':sponsorhtml,'REGISTRATION':reg,'DESCRIPTION':e(desc)}
+ values={'YEAR':str(c['year']),'DATES':e(label),'WEEKEND':e(c['weekendLabel']),'START_TIME':e(c['startTime']),'FINAL_TIME':e(c['finalLapTime']),'RACES':races,'SCHEDULE':schedule,'SPONSORS':sponsorhtml,'REGISTRATION':reg,'REGISTRATION_HREF':e(c['registrationURL']) if c['registrationStatus']=='open' else 'index.html#registration','DESCRIPTION':e(desc)}
  rendered={}
  for path in (ROOT/'templates').glob('*.html'):
   text=path.read_text(encoding='utf-8')

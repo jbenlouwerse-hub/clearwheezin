@@ -19,7 +19,7 @@ Edit these fields in `event-config.json`, then rebuild:
 - `registrationStatus: "open"` requires an explicit HTTPS `registrationURL`; the build rejects an empty/invalid URL.
 - `registrationStatus: "closed"` displays **Registration Closed**.
 
-Status never changes automatically with the date. Navigation leads to `index.html#registration`. Old forms are retained only within the clearly labelled historical 2026 archive.
+Status never changes automatically with the date. When registration is open, navigation and footer registration links lead directly to the configured registration URL. Otherwise they lead to `index.html#registration`. Old forms are retained only within the clearly labelled historical 2026 archive.
 
 ## Sponsors
 
@@ -62,4 +62,4 @@ The prior working branch was `dev`; these updates are prepared locally on `updat
 
 Before any production publication, inspect repository Settings → Pages and the deployment workflow; review the diff and obtain the owner's explicit approval. No remote branch was pushed and no production deployment was initiated during this implementation. For branch/root Pages hosting, generated root HTML/assets are committed; for an Actions artifact deployment, `_site` is the public artifact. Configure that workflow only after the publishing settings are known. Do not upload gallery-source, the full working repository, or original full-resolution photos.
 
-Outstanding: confirmed photographer mapping, actual sponsor details/logos, final proposed schedule timing, future registration URL, and verification of hosting source/DNS ownership. These do not prevent local completion or review.
+Outstanding: confirmed photographer mapping, actual sponsor details/logos, final proposed schedule timing, and verification of hosting source/DNS ownership. These do not prevent local completion or review.
